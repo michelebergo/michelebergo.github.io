@@ -4,33 +4,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MBLabTech - Firmware, Sistemi Embedded & Automazione</title>
+    <title>MBAstro - Astrofotografia DIY open source</title>
     <meta name="description"
-        content="Laboratorio di ingegneria specializzato in sviluppo firmware, sistemi embedded su misura, automazione astronomica ed elettronica mixed-signal.">
+        content="Strumenti per l'astrofotografia costruiti alla luce del sole: OAPA per l'allineamento polare automatico, plugin N.I.N.A., driver INDI, firmware ESP32 e meccanica stampata in 3D.">
     <meta name="keywords"
-        content="firmware, sistemi embedded, automazione, elettronica, microcontrollori, RTOS, progettazione PCB, MBLabTech, Michele Bergo">
-    <meta name="author" content="MBLabTech">
+        content="astrofotografia, allineamento polare, OAPA, N.I.N.A., plugin NINA, INDI, KStars, Ekos, ESP32, TMC2209, open source, DIY, MBAstro, Michele Bergo">
+    <meta name="author" content="MBAstro">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://mblabtech.com/it.html">
-    <meta property="og:title" content="MBLabTech - Ingegneria Firmware e Sistemi Embedded">
+    <meta property="og:title" content="MBAstro - Astrofotografia DIY open source">
     <meta property="og:description"
-        content="Laboratorio di ingegneria specializzato in sviluppo firmware, sistemi embedded su misura, automazione astronomica ed elettronica.">
+        content="OAPA per l'allineamento polare automatico, plugin N.I.N.A., driver INDI, firmware ESP32 e meccanica stampata in 3D, tutto open source.">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://mblabtech.com/it.html">
-    <meta property="twitter:title" content="MBLabTech - Laboratorio di Ingegneria">
+    <meta property="twitter:title" content="MBAstro - Astrofotografia DIY open source">
     <meta property="twitter:description"
-        content="Sviluppo firmware, sistemi embedded, automazione ed elettronica mixed-signal.">
+        content="OAPA per l'allineamento polare automatico, plugin N.I.N.A., driver INDI, firmware ESP32 e meccanica stampata in 3D, tutto open source.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/mbastro-mark.svg">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&display=swap"
         rel="stylesheet">
 
     <!-- External CSS -->
@@ -47,15 +49,15 @@
     <header class="navbar">
         <div class="container nav-container">
             <a href="it.html" class="logo">
-                <!-- <img src="logo.png" alt="MBLabTech Logo" class="logo-img"> -->
-                <span class="logo-text">MB<span>LabTech</span></span>
+                <img src="assets/mbastro-mark.svg" alt="MBAstro" class="logo-img">
+                <span class="logo-text">MB<span>Astro</span></span>
             </a>
 
             <nav class="nav-links">
-                <a href="#services">Competenze</a>
-                <a href="#about">Chi Siamo</a>
                 <a href="#projects">Progetti</a>
-                <a href="#contact" class="btn btn-outline">Contattaci</a>
+                <a href="#about">Chi sono</a>
+                <a href="#follow">Seguimi</a>
+                <a href="#contact" class="btn btn-outline">Contatti</a>
 
                 <!-- Language Selector -->
                 <div class="lang-switcher">
@@ -65,7 +67,7 @@
                 </div>
             </nav>
 
-            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <button class="mobile-menu-toggle" aria-label="Apri menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -77,27 +79,75 @@
     <section class="hero">
         <div class="container hero-content">
             <div class="hero-text">
-                <span class="badge">Laboratorio di Ingegneria Avanzata</span>
-                <h1>Progettiamo il futuro di <span class="text-gradient">Hardware & Automazione</span></h1>
-                <p>Sviluppiamo firmware robusto, progettiamo sistemi embedded ad alta affidabilità e realizziamo
-                    soluzioni automatizzate per applicazioni mission-critical.</p>
+                <span class="badge">Astrofotografia DIY open source</span>
+                <h1>Strumenti per l'astrofotografia, <span class="text-gradient">costruiti alla luce del sole</span></h1>
+                <p>Allineamento polare motorizzato, plugin N.I.N.A., driver INDI, firmware ESP32 e meccanica stampata in
+                    3D. Tutto viene pubblicato man mano che matura, comprese le parti che la prima volta non hanno
+                    funzionato.</p>
                 <div class="hero-cta">
-                    <a href="#services" class="btn btn-primary">Scopri le nostre competenze</a>
+                    <a href="#projects" class="btn btn-primary">Guarda i progetti</a>
+                    <a href="https://www.youtube.com/@MBAstro1" class="btn btn-outline" target="_blank"
+                        rel="noopener">Il canale YouTube</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
+    <!-- Projects Section -->
+    <section id="projects" class="services">
         <div class="container">
             <div class="section-header">
-                <h2>Le nostre <span class="text-gradient">Discipline Core</span></h2>
-                <p>Servizi ingegneristici specializzati per dare vita a idee complesse e ad alte prestazioni.</p>
+                <h2>I <span class="text-gradient">progetti</span></h2>
+                <p>Quattro filoni, un obiettivo: una notte di riprese che va avanti da sola, su hardware che puoi
+                    costruire.</p>
             </div>
 
             <div class="services-grid">
-                <!-- Firmware -->
+                <!-- OAPA -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="2" x2="12" y2="6"></line>
+                            <line x1="12" y1="18" x2="12" y2="22"></line>
+                            <line x1="2" y1="12" x2="6" y2="12"></line>
+                            <line x1="18" y1="12" x2="22" y2="12"></line>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>OAPA: allineamento polare automatico</h3>
+                    <p>Due motori passo-passo tra treppiede e montatura, un ESP32, e il plugin Three Point Polar
+                        Alignment che li guida finché la montatura è allineata. Senza toccare le manopole. Il firmware
+                        di riferimento gira su TMC2209 o su qualunque driver STEP/DIR.</p>
+                    <p><a href="https://github.com/michelebergo/oapa-firmware" target="_blank" rel="noopener">Firmware</a>
+                        &middot; <a href="https://github.com/michelebergo/nina.plugin.polaralignment" target="_blank"
+                            rel="noopener">Plugin N.I.N.A.</a></p>
+                </div>
+
+                <!-- N.I.N.A. plugins -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3>Plugin per N.I.N.A.</h3>
+                    <p>AI Assistant fa parlare con il proprio setup, con il controllo degli strumenti via MCP. AI
+                        Weather legge una camera all-sky e fa da safety monitor. OpenCode ospita un agente di codice
+                        dentro N.I.N.A.</p>
+                    <p><a href="https://github.com/michelebergo/nina.plugin.aiassistant" target="_blank"
+                            rel="noopener">AI Assistant</a> &middot; <a
+                            href="https://github.com/michelebergo/nina.plugin.aiweather" target="_blank"
+                            rel="noopener">AI Weather</a> &middot; <a
+                            href="https://github.com/michelebergo/nina.plugin.opencode" target="_blank"
+                            rel="noopener">OpenCode</a></p>
+                </div>
+
+                <!-- Drivers and integrations -->
                 <div class="service-card">
                     <div class="service-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -106,12 +156,17 @@
                             <polyline points="8 6 2 12 8 18"></polyline>
                         </svg>
                     </div>
-                    <h3>Sviluppo Firmware</h3>
-                    <p>Firmware bare-metal e basato su RTOS per microcontrollori (ARM Cortex-M, ESP32, AVR).
-                        Architettura del codice altamente ottimizzata, affidabile e sicura.</p>
+                    <h3>Driver e integrazioni</h3>
+                    <p>OAPA per KStars/Ekos tramite un driver INDI, un daemon Linux che trasforma qualunque single-board
+                        computer in un dispositivo OAPA, e un server MCP che espone N.I.N.A. a qualunque client AI.</p>
+                    <p><a href="https://github.com/michelebergo/indi-oapa" target="_blank" rel="noopener">indi-oapa</a>
+                        &middot; <a href="https://github.com/michelebergo/oapa-linux-daemon" target="_blank"
+                            rel="noopener">Daemon Linux</a> &middot; <a
+                            href="https://github.com/michelebergo/nina_mcp_server" target="_blank" rel="noopener">Server
+                            MCP</a></p>
                 </div>
 
-                <!-- Embedded Systems -->
+                <!-- Mechanics and electronics -->
                 <div class="service-card">
                     <div class="service-icon">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -128,38 +183,11 @@
                             <line x1="1" y1="14" x2="4" y2="14"></line>
                         </svg>
                     </div>
-                    <h3>Sistemi Embedded</h3>
-                    <p>Progettazione di sistemi end-to-end, dalle specifiche ai prototipi funzionali. Integrazione
-                        sensori, interfacce di comunicazione e power management.</p>
-                </div>
-
-                <!-- Electronics -->
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
-                        </svg>
-                    </div>
-                    <h3>Elettronica Mixed-Signal</h3>
-                    <p>Analog front-ends di precisione, design digitale ad alta velocità e layout PCB personalizzati.
-                        Focus sull'integrità del segnale e basso rumore.</p>
-                </div>
-
-                <!-- Automation -->
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="3"></circle>
-                            <path
-                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
-                            </path>
-                        </svg>
-                    </div>
-                    <h3>Automazione e Controllo</h3>
-                    <p>Dall'automazione astronomica (controllo osservatori) alla robotica industriale. Logica, sensori e
-                        attuatori per operations autonome.</p>
+                    <h3>Meccanica ed elettronica</h3>
+                    <p>La piattaforma alt/az vera e propria, disegnata in FreeCAD per stampa e lavorazione, più il lato
+                        ESP32 e driver: cablaggi, correnti, microstep, e quello che le notti sul campo hanno insegnato
+                        sul gioco meccanico.</p>
+                    <p>CAD e note di costruzione saranno pubblicati man mano che il progetto viene validato.</p>
                 </div>
             </div>
         </div>
@@ -169,86 +197,82 @@
     <section id="about" class="about">
         <div class="container about-content">
             <div class="about-text">
-                <h2>Dietro <span class="text-gradient">MBLabTech</span></h2>
-                <p>Fondato da Michele Bergo, MBLabTech è un laboratorio ingegneristico indipendente spinto dalla
-                    passione per la creazione di soluzioni tecnologiche affidabili ed efficienti. Con profonda
-                    esperienza nell'elettronica e nel software, colmiamo il divario tra idee astratte e prototipi fisici
-                    funzionanti.</p>
-                <p>Crediamo nella qualità ingegneristica assoluta: codice pulito, solidità hardware ed estrema
-                    attenzione al dettaglio. La nostra missione è collaborare con aziende innovative per risolvere i
-                    loro ostacoli tecnologici più complessi.</p>
+                <h2>Dietro <span class="text-gradient">MBAstro</span></h2>
+                <p>Sono Michele Bergo, ingegnere elettronico a Padova. MBAstro è quello che faccio nel tempo libero:
+                    strumenti che fanno andare avanti da sola una notte di astrofotografia, sviluppati in autonomia e
+                    condivisi con chi li prova sotto cieli veri.</p>
+                <p>Tutto quello che c'è qui è gratuito e open source, e resta così. Se costruisci uno di questi
+                    progetti, o vorresti farlo, il server Discord è dove se ne parla. Mi occupo anche di firmware
+                    embedded ed elettronica mixed-signal su commessa: per quello c'è l'email in fondo alla pagina.</p>
             </div>
             <div class="about-stats">
                 <div class="stat-item">
-                    <span class="stat-number">10+</span>
-                    <span class="stat-label">Anni di Esperienza</span>
-                </div>
-                <div class="stat-item">
                     <span class="stat-number">100%</span>
-                    <span class="stat-label">Focus sull'Ingegneria</span>
+                    <span class="stat-label">Open source</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">24/7</span>
-                    <span class="stat-label">Standard di Affidabilità</span>
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Ecosistemi: N.I.N.A. e KStars/Ekos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">0 &euro;</span>
+                    <span class="stat-label">Per usare qualunque cosa</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects / Case Studies -->
-    <section id="projects" class="projects">
+    <!-- Follow -->
+    <section id="follow" class="projects">
         <div class="container">
             <div class="section-header">
-                <h2>Progetti in <span class="text-gradient">Evidenza</span></h2>
-                <p>Uno sguardo ravvicinato alle nostre recenti sfide e soluzioni ingegneristiche.</p>
+                <h2>Dove <span class="text-gradient">seguirmi</span></h2>
+                <p>Video, codice, e il posto dove arrivano costruzioni e domande.</p>
             </div>
             <div class="projects-grid">
-                <div class="project-card">
+                <a class="project-card" href="https://www.youtube.com/@MBAstro1" target="_blank" rel="noopener">
                     <div class="project-overlay">
-                        <h4>Automazione Astronomica</h4>
-                        <p>Sistema completo di controllo per osservatorio, con firmware ESP32 custom per la
-                            sincronizzazione della cupola e della montatura del telescopio.</p>
+                        <h4>YouTube</h4>
+                        <p>Costruzioni, notti sul campo e risultati, belli o brutti. Canale nuovo, primi video in
+                            arrivo.</p>
                     </div>
-                </div>
-                <div class="project-card">
+                </a>
+                <a class="project-card" href="https://discord.gg/QFYRGEdWT" target="_blank" rel="noopener">
                     <div class="project-overlay">
-                        <h4>Hub Sensori Industriali</h4>
-                        <p>Dispositivo di acquisizione dati multi-protocollo RTOS a basissimo consumo per ambienti
-                            estremi industriali.</p>
+                        <h4>Discord</h4>
+                        <p>Il server OAPA: hardware, beta test, aiuto per la propria costruzione. In inglese.</p>
                     </div>
-                </div>
-                <div class="project-card">
+                </a>
+                <a class="project-card" href="https://github.com/michelebergo" target="_blank" rel="noopener">
                     <div class="project-overlay">
-                        <h4>Scheda Mixed-Signal</h4>
-                        <p>Layout PCB ad altissima precisione per misurazioni scientifiche con bassissimo rumore e forte
-                            integrità del segnale.</p>
+                        <h4>GitHub</h4>
+                        <p>Tutto il codice: firmware, plugin, driver, e il CAD man mano che viene rilasciato.</p>
                     </div>
-                </div>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Let's Build Something Together (CTA / Contact) -->
+    <!-- Contact -->
     <section id="contact" class="cta-section">
         <div class="container cta-container">
             <div class="cta-text">
-                <h2>Costruiamo qualcosa <span class="text-gradient">insieme</span></h2>
-                <p>Hai in mente un progetto complesso o hai bisogno di supporto lato ingegneristico? Inviaci un
-                    messaggio per parlarne nei dettagli.</p>
+                <h2>Scrivimi</h2>
+                <p>Domande su una costruzione, un resoconto di prova, un'idea per la piattaforma: Discord è la via più
+                    rapida. Per tutto il resto, o se preferisci scrivere, usa il modulo.</p>
             </div>
             <div class="cta-form-wrapper">
                 <form action="mailto:contacts@mblabtech.com" method="GET" enctype="text/plain" class="contact-form">
                     <div class="form-group">
                         <label for="subject">Oggetto</label>
-                        <input type="text" id="subject" name="subject" placeholder="Oggetto della richiesta..."
-                            required>
+                        <input type="text" id="subject" name="subject" placeholder="A proposito di OAPA..." required>
                     </div>
                     <div class="form-group">
                         <label for="body">Messaggio</label>
-                        <textarea id="body" name="body" rows="4" placeholder="Parlaci del tuo progetto..."
+                        <textarea id="body" name="body" rows="4" placeholder="Raccontami il tuo setup o la tua idea..."
                             required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary submit-btn">Invia con il tuo Client Email</button>
+                    <button type="submit" class="btn btn-primary submit-btn">Invia con il client email</button>
                 </form>
             </div>
         </div>
@@ -259,21 +283,25 @@
         <div class="container footer-content">
             <div class="footer-brand">
                 <a href="#" class="logo">
-                    <span class="logo-text">MB<span>LabTech</span></span>
+                    <img src="assets/mbastro-mark.svg" alt="MBAstro" class="logo-img">
+                    <span class="logo-text">MB<span>Astro</span></span>
                 </a>
-                <p>Laboratorio ingegneristico per sistemi embedded, automazione e elettronica mixed-signal.</p>
+                <p>Astrofotografia DIY open source: OAPA, plugin N.I.N.A., driver INDI, firmware ESP32 e meccanica
+                    stampata in 3D.</p>
             </div>
             <div class="footer-contact">
-                <h3>Contatti</h3>
+                <h3>Link</h3>
                 <p style="margin-bottom: 12px; color: var(--text-secondary);">
-                    Via Maroncelli 15/B<br>
-                    35129 Padova, Italia
+                    <a href="https://www.youtube.com/@MBAstro1" target="_blank" rel="noopener">YouTube</a> &middot;
+                    <a href="https://discord.gg/QFYRGEdWT" target="_blank" rel="noopener">Discord</a> &middot;
+                    <a href="https://github.com/michelebergo" target="_blank" rel="noopener">GitHub</a> &middot;
+                    <a href="https://buymeacoffee.com/michelebergo" target="_blank" rel="noopener">Offrimi un caffè</a>
                 </p>
                 <a href="mailto:contacts@mblabtech.com" class="contact-email">contacts@mblabtech.com</a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 MBLabTech. Tutti i diritti riservati.</p>
+            <p>&copy; 2026 MBAstro &middot; Michele Bergo. Codice con licenza MIT salvo diversa indicazione.</p>
         </div>
     </footer>
 

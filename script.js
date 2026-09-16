@@ -1,5 +1,5 @@
 /**
- * MBLabTech - Interactions
+ * MBAstro - Interactions
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
             navLinks.style.top = '100%';
             navLinks.style.left = '0';
             navLinks.style.width = '100%';
-            navLinks.style.background = 'rgba(10, 10, 15, 0.95)';
+            navLinks.style.background = 'rgba(0, 0, 0, 0.97)';
             navLinks.style.padding = '20px 0';
             navLinks.style.borderBottom = '1px solid rgba(255, 255, 255, 0.1)';
         }

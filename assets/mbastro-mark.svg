@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <!-- MBAstro mark on a transparent ground: white wordmark, blue four-point star.
+       Same geometry as the YouTube avatar and the INDI manufacturer logo. -->
+  <path d="M600 208 L611 245 L648 256 L611 267 L600 304 L589 267 L552 256 L589 245 Z" fill="#2a7fd6"/>
+  <text x="392" y="452" text-anchor="middle" font-family="Arial Black, Segoe UI Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="250" letter-spacing="-6" fill="#ffffff">MB</text>
+  <rect x="168" y="492" width="464" height="9" fill="#ffffff"/>
+  <text x="400" y="590" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="400" font-size="66" letter-spacing="22" fill="#c9ced8">ASTRO</text>
+</svg>
